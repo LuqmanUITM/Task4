@@ -1,0 +1,7 @@
+Mechanical challenges include selecting a locomotion layout that matches terrain, designing a chassis that is stiff yet lightweight, controlling vibration so cameras and LiDAR stay calibrated, packaging batteries, computers, and sensors with adequate cooling and making the system maintainable.
+
+Electronics challenges include power monitoring, regulation and protection, and grounding. Wiring must survive shock and motion, connectors and the compute stack must communicate reliably across buses. Accurate time synchronization across devices is essential for sensor fusion and control.
+
+Software challenges include writing or choosing drivers, calibrating sensors, fusing asynchronous data, and achieving robust localization for mapping function, implementing motor control and navigation planning including obstacle avoidance.
+
+ROS 2 helps integrate all of this by standardizing interfaces and communication. Its DDS-based publish and subscribe middleware supports distributed systems with configurable QoS to match each sensor stream and control loop. Nodes become modular, reusable components with common message types. tf2 provides a consistent transform tree for frames. Tools like rosbag2, rviz2, and launch improve debugging and reproducibility.
